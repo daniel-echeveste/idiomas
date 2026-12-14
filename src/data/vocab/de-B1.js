@@ -1,0 +1,133 @@
+// Alemán B1 · vocabulario por temas: [palabra, español]
+export default [
+  {
+    topic: "Trabajo y carrera",
+    words: [
+      ["die Bewerbung", "la solicitud de empleo"], ["sich bewerben", "presentarse (a un puesto)"], ["das Vorstellungsgespräch", "la entrevista de trabajo"],
+      ["die Erfahrung", "la experiencia"], ["die Ausbildung", "la formación profesional"], ["die Weiterbildung", "la formación continua"],
+      ["die Fähigkeit", "la capacidad"], ["die Kenntnisse", "los conocimientos"], ["die Qualifikation", "la cualificación"], ["der Vertrag", "el contrato"],
+      ["befristet", "temporal"], ["unbefristet", "indefinido"], ["die Probezeit", "el periodo de prueba"], ["kündigen", "despedir / dimitir"],
+      ["die Kündigung", "el despido / la dimisión"], ["der Lohn", "el salario"], ["die Steuer", "el impuesto"], ["die Karriere", "la carrera profesional"],
+      ["befördern", "ascender (a alguien)"], ["die Beförderung", "el ascenso"], ["der Vorgesetzte", "el superior"], ["die Abteilung", "el departamento"],
+      ["verantwortlich", "responsable"], ["die Verantwortung", "la responsabilidad"], ["zuständig", "competente (encargado de)"],
+      ["die Bedingungen", "las condiciones"], ["die Arbeitszeit", "el horario laboral"], ["flexibel", "flexible"], ["das Homeoffice", "el teletrabajo"],
+      ["der Termindruck", "la presión de plazos"],
+    ],
+  },
+  {
+    topic: "Opinión y debate",
+    words: [
+      ["die Meinung", "la opinión"], ["meiner Meinung nach", "en mi opinión"], ["der Ansicht sein", "opinar, ser de la opinión"], ["überzeugen", "convencer"],
+      ["überzeugt", "convencido"], ["der Vorteil", "la ventaja"], ["der Nachteil", "la desventaja"], ["das Argument", "el argumento"], ["behaupten", "afirmar"],
+      ["zustimmen", "estar de acuerdo"], ["widersprechen", "contradecir"], ["einverstanden", "de acuerdo"], ["diskutieren", "debatir"],
+      ["die Diskussion", "el debate"], ["vergleichen", "comparar"], ["der Vergleich", "la comparación"], ["einerseits", "por un lado"],
+      ["andererseits", "por otro lado"], ["außerdem", "además"], ["trotzdem", "a pesar de ello"], ["deshalb", "por eso"], ["deswegen", "por eso"],
+      ["zum Beispiel", "por ejemplo"], ["eigentlich", "en realidad"], ["wahrscheinlich", "probablemente"], ["vermutlich", "presumiblemente"],
+      ["offensichtlich", "evidentemente"], ["tatsächlich", "efectivamente"], ["ehrlich gesagt", "sinceramente"], ["im Gegenteil", "al contrario"],
+    ],
+  },
+  {
+    topic: "Sociedad",
+    words: [
+      ["die Gesellschaft", "la sociedad"], ["die Bevölkerung", "la población"], ["die Politik", "la política"], ["die Regierung", "el gobierno"],
+      ["die Wahl", "la elección"], ["die Partei", "el partido"], ["das Gesetz", "la ley"], ["das Recht", "el derecho"], ["die Freiheit", "la libertad"],
+      ["die Armut", "la pobreza"], ["der Reichtum", "la riqueza"], ["die Arbeitslosigkeit", "el desempleo"], ["die Migration", "la migración"],
+      ["der Ausländer", "el extranjero"], ["die Integration", "la integración"], ["die Kultur", "la cultura"], ["die Tradition", "la tradición"],
+      ["die Religion", "la religión"], ["die Generation", "la generación"], ["die Jugend", "la juventud"], ["der Rentner", "el jubilado"],
+      ["die Rente", "la pensión"], ["ehrenamtlich", "voluntario (sin cobrar)"], ["die Demokratie", "la democracia"], ["die Gemeinschaft", "la comunidad"],
+    ],
+  },
+  {
+    topic: "Medio ambiente",
+    words: [
+      ["die Umwelt", "el medio ambiente"], ["der Umweltschutz", "la protección del medio ambiente"], ["der Klimawandel", "el cambio climático"],
+      ["die Energie", "la energía"], ["der Strom", "la electricidad"], ["sparen", "ahorrar"], ["verschwenden", "derrochar"], ["der Abfall", "los residuos"],
+      ["recyceln", "reciclar"], ["die Verschmutzung", "la contaminación"], ["die Luft", "el aire"], ["die Erde", "la Tierra / la tierra"],
+      ["die Pflanze", "la planta"], ["das Klima", "el clima"], ["die Hitze", "el calor"], ["die Trockenheit", "la sequía"], ["die Überschwemmung", "la inundación"],
+      ["erneuerbar", "renovable"], ["die Solarenergie", "la energía solar"], ["der Verkehr", "el tráfico"], ["öffentliche Verkehrsmittel", "el transporte público"],
+      ["umweltfreundlich", "ecológico"], ["schützen", "proteger"], ["die Zukunft", "el futuro"], ["die Ressource", "el recurso"],
+    ],
+  },
+  {
+    topic: "Salud y estilo de vida",
+    words: [
+      ["die Ernährung", "la alimentación"], ["sich ernähren", "alimentarse"], ["die Diät", "la dieta"], ["abnehmen", "adelgazar"], ["zunehmen", "engordar"],
+      ["das Gewicht", "el peso"], ["sich bewegen", "moverse"], ["die Bewegung", "el ejercicio físico"], ["der Stress", "el estrés"], ["entspannen", "relajarse"],
+      ["die Entspannung", "la relajación"], ["der Schlaf", "el sueño (dormir)"], ["rauchen", "fumar"], ["die Sucht", "la adicción"], ["die Behandlung", "el tratamiento"],
+      ["die Untersuchung", "la revisión médica / el examen"], ["die Operation", "la operación"], ["der Blutdruck", "la tensión arterial"],
+      ["die Krankheit", "la enfermedad"], ["vorbeugen", "prevenir"], ["das Fitnessstudio", "el gimnasio"], ["der Verein", "el club, la asociación"],
+      ["die Mannschaft", "el equipo (deportivo)"], ["trainieren", "entrenar"], ["der Sport", "el deporte"],
+    ],
+  },
+  {
+    topic: "Educación",
+    words: [
+      ["die Bildung", "la educación (formación)"], ["das Studium", "los estudios universitarios"], ["das Fach", "la asignatura"], ["die Note", "la nota"],
+      ["bestehen", "aprobar"], ["durchfallen", "suspender"], ["der Abschluss", "el título / la graduación"], ["das Zeugnis", "el boletín / certificado"],
+      ["die Hausaufgaben", "los deberes"], ["die Klasse", "la clase (grupo)"], ["die Vorlesung", "la clase magistral"], ["das Semester", "el semestre"],
+      ["das Stipendium", "la beca"], ["die Bibliothek", "la biblioteca"], ["nachschlagen", "consultar (en un libro)"], ["das Wörterbuch", "el diccionario"],
+      ["üben", "practicar"], ["die Übung", "el ejercicio"], ["sich konzentrieren", "concentrarse"], ["die Aufmerksamkeit", "la atención"],
+      ["auswendig lernen", "aprender de memoria"], ["der Fehler", "el error"], ["verbessern", "mejorar / corregir"], ["die Lösung", "la solución"],
+      ["das Ziel", "el objetivo"],
+    ],
+  },
+  {
+    topic: "Trámites y vivienda",
+    words: [
+      ["der Mietvertrag", "el contrato de alquiler"], ["die Kaution", "la fianza"], ["die Wohngemeinschaft", "el piso compartido"],
+      ["der Mitbewohner", "el compañero de piso"], ["der Hausmeister", "el conserje"], ["die Hausordnung", "las normas de la comunidad"],
+      ["die Reparatur", "la reparación"], ["der Handwerker", "el operario (fontanero, electricista…)"], ["sich beschweren", "quejarse"],
+      ["die Beschwerde", "la queja"], ["das Formular", "el formulario"], ["ausfüllen", "rellenar"], ["unterschreiben", "firmar"], ["die Unterschrift", "la firma"],
+      ["das Amt", "la oficina pública"], ["die Behörde", "el organismo oficial"], ["die Anmeldung", "el registro / empadronamiento"], ["die Frist", "el plazo"],
+      ["die Gebühr", "la tasa"], ["das Konto", "la cuenta bancaria"], ["überweisen", "transferir"], ["die Überweisung", "la transferencia"],
+      ["die Rechnung", "la factura / la cuenta"], ["die Quittung", "el recibo"], ["das Bürgeramt", "la oficina de atención ciudadana"],
+    ],
+  },
+  {
+    topic: "Sentimientos y carácter",
+    words: [
+      ["das Gefühl", "el sentimiento"], ["die Freude", "la alegría"], ["die Angst", "el miedo"], ["die Sorge", "la preocupación"],
+      ["sich Sorgen machen", "preocuparse"], ["die Enttäuschung", "la decepción"], ["enttäuscht", "decepcionado"], ["stolz", "orgulloso"],
+      ["eifersüchtig", "celoso"], ["neidisch", "envidioso"], ["ehrlich", "sincero"], ["höflich", "educado"], ["unhöflich", "maleducado"],
+      ["geduldig", "paciente"], ["ungeduldig", "impaciente"], ["zuverlässig", "fiable"], ["faul", "vago"], ["fleißig", "trabajador"],
+      ["selbstbewusst", "seguro de sí mismo"], ["schüchtern", "tímido"], ["neugierig", "curioso"], ["großzügig", "generoso"], ["mutig", "valiente"],
+      ["empfindlich", "sensible"], ["die Laune", "el humor (estado de ánimo)"],
+    ],
+  },
+  {
+    topic: "Medios y tecnología",
+    words: [
+      ["die Technik", "la técnica / tecnología"], ["das Gerät", "el aparato"], ["der Bildschirm", "la pantalla"], ["die Tastatur", "el teclado"],
+      ["speichern", "guardar"], ["löschen", "borrar"], ["installieren", "instalar"], ["das Programm", "el programa"], ["die Datei", "el archivo"],
+      ["der Anhang", "el adjunto"], ["das soziale Netzwerk", "la red social"], ["posten", "publicar (en redes)"], ["teilen", "compartir"], ["der Nutzer", "el usuario"],
+      ["das Profil", "el perfil"], ["online", "en línea"], ["die Werbung", "la publicidad"], ["der Artikel", "el artículo"], ["der Bericht", "el informe / reportaje"],
+      ["die Schlagzeile", "el titular"], ["der Journalist", "el periodista"], ["das Interview", "la entrevista (prensa)"], ["die Umfrage", "la encuesta"],
+      ["berichten", "informar"], ["veröffentlichen", "publicar"], ["aktuell", "actual"],
+    ],
+  },
+  {
+    topic: "Verbos",
+    words: [
+      ["sich entscheiden", "decidirse"], ["erfahren", "enterarse"], ["sich gewöhnen an", "acostumbrarse a"], ["vorschlagen", "proponer"],
+      ["sich verabreden", "quedar (citarse)"], ["sich kümmern um", "ocuparse de"], ["sich interessieren für", "interesarse por"],
+      ["sich bedanken", "dar las gracias"], ["sich entschuldigen", "disculparse"], ["sich verlassen auf", "contar con, confiar en"],
+      ["sich unterhalten", "conversar"], ["sich aufregen", "alterarse"], ["sich erholen", "recuperarse"], ["sich vorstellen", "imaginarse / presentarse"],
+      ["sich wundern", "sorprenderse"], ["sich verhalten", "comportarse"], ["erreichen", "alcanzar"], ["erwarten", "esperar (expectativa)"],
+      ["erlauben", "permitir"], ["verbieten", "prohibir"], ["vermeiden", "evitar"], ["verlangen", "exigir"], ["behandeln", "tratar"],
+      ["beschreiben", "describir"], ["besprechen", "hablar sobre (algo)"], ["beraten", "aconsejar"], ["bemerken", "notar"], ["beobachten", "observar"],
+      ["entwickeln", "desarrollar"], ["gründen", "fundar"], ["herstellen", "fabricar"], ["leiten", "dirigir"], ["lösen", "resolver"], ["nutzen", "aprovechar"],
+      ["planen", "planificar"], ["schaffen", "lograr"], ["teilnehmen", "participar"], ["unterstützen", "apoyar"], ["vertrauen", "confiar"],
+      ["sich lohnen", "merecer la pena"],
+    ],
+  },
+  {
+    topic: "Conectores",
+    words: [
+      ["weil", "porque"], ["dass", "que"], ["wenn", "si / cuando"], ["als", "cuando (pasado)"], ["ob", "si (pregunta indirecta)"], ["obwohl", "aunque"],
+      ["damit", "para que"], ["während", "mientras"], ["bevor", "antes de que"], ["nachdem", "después de que"], ["seitdem", "desde que"],
+      ["sobald", "en cuanto"], ["falls", "en caso de que"], ["sondern", "sino"], ["entweder … oder", "o… o"], ["sowohl … als auch", "tanto… como"],
+      ["weder … noch", "ni… ni"], ["je … desto", "cuanto más… más"], ["allerdings", "sin embargo"], ["jedoch", "no obstante"], ["also", "así que"],
+      ["nämlich", "es que, o sea"], ["sonst", "si no, de lo contrario"], ["inzwischen", "mientras tanto"], ["plötzlich", "de repente"],
+    ],
+  },
+];

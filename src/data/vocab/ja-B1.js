@@ -1,0 +1,140 @@
+// Japonés B1 (≈N3) · vocabulario por temas: [palabra, español, lectura]
+export default [
+  {
+    topic: "Trabajo y carrera",
+    words: [
+      ["就職", "conseguir empleo", "しゅうしょく"], ["就職活動", "búsqueda de empleo", "しゅうしょくかつどう"], ["面接", "entrevista", "めんせつ"],
+      ["履歴書", "currículum", "りれきしょ"], ["応募する", "presentarse (a un puesto)", "おうぼする"], ["採用する", "contratar", "さいようする"], ["契約", "contrato", "けいやく"],
+      ["正社員", "empleado fijo", "せいしゃいん"], ["派遣", "trabajo temporal (por agencia)", "はけん"], ["経験", "experiencia", "けいけん"], ["能力", "capacidad", "のうりょく"],
+      ["資格", "titulación, certificado", "しかく"], ["責任", "responsabilidad", "せきにん"], ["部署", "departamento", "ぶしょ"], ["上司", "superior, jefe", "じょうし"],
+      ["部下", "subordinado", "ぶか"], ["先輩", "veterano, superior", "せんぱい"], ["後輩", "novato, menor", "こうはい"], ["昇進", "ascenso", "しょうしん"],
+      ["締め切り", "fecha límite", "しめきり"], ["ストレス", "estrés", "sutoresu"], ["定年", "edad de jubilación", "ていねん"], ["退職する", "jubilarse, retirarse", "たいしょくする"],
+      ["在宅勤務", "teletrabajo", "ざいたくきんむ"], ["給料日", "día de cobro", "きゅうりょうび"], ["報告する", "informar", "ほうこくする"], ["相談する", "consultar", "そうだんする"],
+      ["担当", "encargado", "たんとう"], ["企画", "proyecto, planificación", "きかく"], ["目標", "objetivo", "もくひょう"],
+    ],
+  },
+  {
+    topic: "Estudios",
+    words: [
+      ["専門", "especialidad", "せんもん"], ["学部", "facultad", "がくぶ"], ["卒業する", "graduarse", "そつぎょうする"], ["入学する", "ingresar (en una escuela)", "にゅうがくする"],
+      ["受験", "hacer exámenes de acceso", "じゅけん"], ["合格する", "aprobar (un examen)", "ごうかくする"], ["不合格", "suspenso", "ふごうかく"], ["成績", "notas, calificaciones", "せいせき"],
+      ["奨学金", "beca", "しょうがくきん"], ["留学する", "estudiar en el extranjero", "りゅうがくする"], ["論文", "tesis, artículo académico", "ろんぶん"],
+      ["研究", "investigación", "けんきゅう"], ["講義", "clase magistral", "こうぎ"], ["発表", "presentación", "はっぴょう"], ["教育", "educación", "きょういく"],
+      ["知識", "conocimiento", "ちしき"], ["復習", "repaso", "ふくしゅう"], ["予習", "preparación previa", "よしゅう"], ["暗記する", "memorizar", "あんきする"],
+      ["練習", "práctica", "れんしゅう"], ["間違い", "error", "まちがい"], ["正しい", "correcto", "ただしい"], ["文法", "gramática", "ぶんぽう"], ["単語", "palabra, vocabulario", "たんご"],
+      ["発音", "pronunciación", "はつおん"], ["翻訳", "traducción", "ほんやく"], ["通訳", "interpretación, intérprete", "つうやく"],
+    ],
+  },
+  {
+    topic: "Medio ambiente",
+    words: [
+      ["環境", "medio ambiente", "かんきょう"], ["地球", "la Tierra", "ちきゅう"], ["温暖化", "calentamiento (global)", "おんだんか"], ["気候", "clima", "きこう"],
+      ["汚染", "contaminación", "おせん"], ["空気", "aire", "くうき"], ["エネルギー", "energía", "enerugī"], ["資源", "recursos", "しげん"], ["節約する", "ahorrar", "せつやくする"],
+      ["無駄", "desperdicio, inútil", "むだ"], ["リサイクル", "reciclaje", "risaikuru"], ["分別する", "separar (residuos)", "ぶんべつする"], ["燃えるゴミ", "basura combustible", "もえるゴミ"],
+      ["プラスチック", "plástico", "purasuchikku"], ["自然", "naturaleza", "しぜん"], ["守る", "proteger", "まもる"], ["絶滅", "extinción", "ぜつめつ"],
+      ["災害", "desastre", "さいがい"], ["洪水", "inundación", "こうずい"], ["津波", "tsunami", "つなみ"], ["火事", "incendio", "かじ"], ["電力", "electricidad (energía)", "でんりょく"],
+      ["太陽光", "luz solar", "たいようこう"], ["排気ガス", "gases de escape", "はいきガス"], ["エコ", "ecológico", "eko"],
+    ],
+  },
+  {
+    topic: "Medios y tecnología",
+    words: [
+      ["情報", "información", "じょうほう"], ["記事", "artículo", "きじ"], ["記者", "periodista", "きしゃ"], ["放送", "emisión", "ほうそう"], ["生放送", "en directo", "なまほうそう"],
+      ["広告", "anuncio", "こうこく"], ["画面", "pantalla", "がめん"], ["機械", "máquina", "きかい"], ["技術", "tecnología, técnica", "ぎじゅつ"], ["保存する", "guardar", "ほぞんする"],
+      ["削除する", "borrar", "さくじょする"], ["検索する", "buscar (en internet)", "けんさくする"], ["ダウンロード", "descarga", "daunrōdo"], ["接続", "conexión", "せつぞく"],
+      ["個人情報", "datos personales", "こじんじょうほう"], ["ネット", "la red, internet", "netto"], ["投稿する", "publicar (en redes)", "とうこうする"], ["動画", "vídeo", "どうが"],
+      ["充電", "carga (batería)", "じゅうでん"], ["電池", "pila, batería", "でんち"], ["故障", "avería", "こしょう"], ["設定", "configuración", "せってい"],
+      ["登録する", "registrarse", "とうろくする"], ["利用する", "utilizar", "りようする"],
+    ],
+  },
+  {
+    topic: "Sociedad",
+    words: [
+      ["社会", "sociedad", "しゃかい"], ["政治", "política", "せいじ"], ["政府", "gobierno", "せいふ"], ["選挙", "elecciones", "せんきょ"], ["国民", "ciudadanos, pueblo", "こくみん"],
+      ["法律", "ley", "ほうりつ"], ["権利", "derecho", "けんり"], ["自信", "confianza en uno mismo", "じしん"], ["平和", "paz", "へいわ"], ["戦争", "guerra", "せんそう"],
+      ["問題", "problema", "もんだい"], ["事件", "incidente, caso", "じけん"], ["事故", "accidente", "じこ"], ["犯罪", "delito", "はんざい"], ["警察", "policía", "けいさつ"],
+      ["人口", "población", "じんこう"], ["少子化", "descenso de la natalidad", "しょうしか"], ["高齢化", "envejecimiento", "こうれいか"], ["貧しい", "pobre", "まずしい"],
+      ["税金", "impuestos", "ぜいきん"], ["市役所", "ayuntamiento", "しやくしょ"], ["ボランティア", "voluntariado", "borantia"], ["文化", "cultura", "ぶんか"],
+      ["伝統", "tradición", "でんとう"], ["習慣の違い", "diferencias de costumbres", "しゅうかんのちがい"], ["国際", "internacional", "こくさい"],
+    ],
+  },
+  {
+    topic: "Salud y estilo de vida",
+    words: [
+      ["食生活", "hábitos alimentarios", "しょくせいかつ"], ["栄養", "nutrición", "えいよう"], ["ダイエット", "dieta (adelgazar)", "daietto"], ["体重", "peso corporal", "たいじゅう"],
+      ["やせる", "adelgazar", "yaseru"], ["太る", "engordar", "ふとる"], ["運動する", "hacer ejercicio", "うんどうする"], ["睡眠", "sueño", "すいみん"],
+      ["たばこを吸う", "fumar", "たばこをすう"], ["禁煙", "prohibido fumar", "きんえん"], ["予防", "prevención", "よぼう"], ["症状", "síntoma", "しょうじょう"],
+      ["手術", "operación", "しゅじゅつ"], ["治療", "tratamiento", "ちりょう"], ["検査", "análisis, revisión", "けんさ"], ["疲れる", "cansarse", "つかれる"],
+      ["リラックスする", "relajarse", "rirakkusu suru"], ["体調", "condición física", "たいちょう"], ["生活習慣", "hábitos de vida", "せいかつしゅうかん"], ["精神", "mente, espíritu", "せいしん"],
+    ],
+  },
+  {
+    topic: "Opiniones y discusión",
+    words: [
+      ["意見", "opinión", "いけん"], ["賛成", "a favor", "さんせい"], ["反対", "en contra", "はんたい"], ["理由", "razón, motivo", "りゆう"], ["例えば", "por ejemplo", "たとえば"],
+      ["確かに", "ciertamente", "たしかに"], ["それに", "además", "sore ni"], ["しかし", "sin embargo", "shikashi"], ["だから", "por eso", "dakara"], ["つまり", "es decir", "tsumari"],
+      ["実は", "en realidad", "じつは"], ["結局", "al final", "けっきょく"], ["一方", "por otro lado", "いっぽう"], ["長所", "punto fuerte", "ちょうしょ"], ["短所", "punto débil", "たんしょ"],
+      ["利点", "ventaja", "りてん"], ["欠点", "defecto", "けってん"], ["話し合う", "hablar, discutir", "はなしあう"], ["解決する", "resolver", "かいけつする"],
+      ["納得する", "quedar convencido", "なっとくする"], ["主張する", "afirmar, sostener", "しゅちょうする"], ["批判する", "criticar", "ひはんする"], ["立場", "posición, postura", "たちば"],
+      ["正直", "sinceramente", "しょうじき"], ["賛否", "pros y contras", "さんぴ"],
+    ],
+  },
+  {
+    topic: "Sentimientos y carácter",
+    words: [
+      ["感情", "emoción", "かんじょう"], ["喜ぶ", "alegrarse", "よろこぶ"], ["悲しむ", "entristecerse", "かなしむ"], ["怒り", "ira", "いかり"], ["不安", "inquietud", "ふあん"],
+      ["がっかりする", "decepcionarse", "gakkari suru"], ["うらやましい", "envidiable / tener envidia", "urayamashii"], ["悔しい", "frustrante, rabia", "くやしい"],
+      ["感動する", "emocionarse", "かんどうする"], ["安心する", "tranquilizarse", "あんしんする"], ["緊張する", "ponerse nervioso", "きんちょうする"],
+      ["我慢する", "aguantar", "がまんする"], ["信じる", "creer, confiar", "しんじる"], ["性格", "carácter", "せいかく"], ["明るい性格", "carácter alegre", "あかるいせいかく"],
+      ["正直な", "honesto", "しょうじきな"], ["わがまま", "caprichoso, egoísta", "wagamama"], ["頑固", "testarudo", "がんこ"], ["素直", "sincero, dócil", "すなお"],
+      ["積極的", "activo, proactivo", "せっきょくてき"], ["消極的", "pasivo", "しょうきょくてき"], ["落ち着く", "calmarse", "おちつく"], ["懐かしい", "nostálgico", "なつかしい"],
+      ["寂しがる", "echar de menos", "さびしがる"], ["飽きる", "cansarse de, aburrirse", "あきる"],
+    ],
+  },
+  {
+    topic: "Viajes y cultura",
+    words: [
+      ["観光", "turismo", "かんこう"], ["観光地", "lugar turístico", "かんこうち"], ["名所", "lugar famoso", "めいしょ"], ["展覧会", "exposición", "てんらんかい"],
+      ["美術館", "museo de arte", "びじゅつかん"], ["博物館", "museo", "はくぶつかん"], ["祭り", "festival", "まつり"], ["花見", "contemplar los cerezos", "はなみ"],
+      ["着物", "kimono", "きもの"], ["茶道", "ceremonia del té", "さどう"], ["歴史", "historia", "れきし"], ["城", "castillo", "しろ"], ["景色", "paisaje", "けしき"],
+      ["小説", "novela", "しょうせつ"], ["作家", "escritor", "さっか"], ["芸術", "arte", "げいじゅつ"], ["舞台", "escenario", "ぶたい"], ["観客", "público", "かんきゃく"],
+      ["拍手", "aplauso", "はくしゅ"], ["コンサート", "concierto", "konsāto"], ["両替", "cambio de divisas", "りょうがえ"], ["時差", "diferencia horaria", "じさ"],
+      ["税関", "aduana", "ぜいかん"],
+    ],
+  },
+  {
+    topic: "Verbos",
+    words: [
+      ["受け入れる", "aceptar", "うけいれる"], ["断る", "rechazar", "ことわる"], ["許す", "permitir, perdonar", "ゆるす"], ["禁止する", "prohibir", "きんしする"], ["避ける", "evitar", "さける"],
+      ["得る", "obtener", "える"], ["達成する", "lograr", "たっせいする"], ["発展する", "desarrollarse", "はってんする"], ["改善する", "mejorar", "かいぜんする"],
+      ["悪化する", "empeorar", "あっかする"], ["増える", "aumentar", "ふえる"], ["減る", "disminuir", "へる"], ["比べる", "comparar", "くらべる"], ["表す", "expresar", "あらわす"],
+      ["勧める", "recomendar", "すすめる"], ["提案する", "proponer", "ていあんする"], ["影響する", "influir", "えいきょうする"], ["起こる", "ocurrir", "おこる"],
+      ["気づく", "darse cuenta", "きづく"], ["文句を言う", "quejarse", "もんくをいう"], ["謝る", "disculparse", "あやまる"], ["感謝する", "agradecer", "かんしゃする"],
+      ["育てる", "criar", "そだてる"], ["育つ", "crecer, criarse", "そだつ"], ["参加する", "participar", "さんかする"], ["確かめる", "comprobar", "たしかめる"],
+      ["間に合う", "llegar a tiempo", "まにあう"], ["困る", "tener problemas", "こまる"], ["迷う", "perderse, dudar", "まよう"], ["役に立つ", "ser útil", "やくにたつ"],
+      ["失敗する", "fracasar", "しっぱいする"], ["成功する", "tener éxito", "せいこうする"], ["期待する", "tener expectativas", "きたいする"], ["諦める", "rendirse", "あきらめる"],
+      ["頑張る", "esforzarse", "がんばる"], ["約束を守る", "cumplir una promesa", "やくそくをまもる"],
+    ],
+  },
+  {
+    topic: "Expresiones y conectores",
+    words: [
+      ["まず", "primero", "mazu"], ["次に", "a continuación", "つぎに"], ["最後に", "por último", "さいごに"], ["それでも", "aun así", "soredemo"], ["その上", "además", "そのうえ"],
+      ["ところで", "por cierto", "tokorode"], ["なぜなら", "porque (formal)", "nazenara"], ["そのため", "por ese motivo", "sono tame"], ["ために", "para / por causa de", "tameni"],
+      ["のに", "aunque / a pesar de que", "noni"], ["ながら", "mientras", "nagara"], ["たら", "si / cuando", "tara"], ["ば", "si (condicional)", "ba"],
+      ["かもしれない", "puede que", "kamoshirenai"], ["はずだ", "debería (lógicamente)", "hazu da"], ["ようだ", "parece que", "yō da"], ["らしい", "al parecer", "rashii"],
+      ["わけではない", "no es que...", "wake dewa nai"], ["残念ながら", "lamentablemente", "ざんねんながら"], ["幸い", "por suerte", "さいわい"],
+      ["その結果", "como resultado", "そのけっか"], ["本当に", "de verdad", "ほんとうに"], ["一般的に", "en general", "いっぱんてきに"], ["さすが", "como era de esperar", "sasuga"],
+    ],
+  },
+  {
+    topic: "Vida diaria y trámites",
+    words: [
+      ["家事", "tareas domésticas", "かじ"], ["家計", "economía doméstica", "かけい"], ["光熱費", "gastos de luz y gas", "こうねつひ"], ["支払い", "pago", "しはらい"],
+      ["貯金", "ahorros", "ちょきん"], ["口座", "cuenta bancaria", "こうざ"], ["振り込む", "hacer una transferencia", "ふりこむ"], ["引き出す", "sacar (dinero)", "ひきだす"],
+      ["保証人", "avalista", "ほしょうにん"], ["住民票", "certificado de empadronamiento", "じゅうみんひょう"], ["粗大ゴミ", "basura voluminosa", "そだいごみ"],
+      ["宅配便", "servicio de mensajería", "たくはいびん"], ["不在票", "aviso de entrega fallida", "ふざいひょう"], ["管理人", "conserje, administrador", "かんりにん"],
+      ["騒音", "ruido", "そうおん"], ["苦情", "queja, reclamación", "くじょう"], ["戸締まり", "cerrar con llave", "とじまり"], ["町内会", "asociación de vecinos", "ちょうないかい"],
+    ],
+  },
+];

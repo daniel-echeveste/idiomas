@@ -1,0 +1,130 @@
+// Euskara B1 · vocabulario por temas: [palabra, español]
+export default [
+  {
+    topic: "Trabajo y carrera",
+    words: [
+      ["lanbidea", "la profesión"], ["lan-elkarrizketa", "la entrevista de trabajo"], ["hautagaia", "el candidato"], ["kontratatu", "contratar"],
+      ["kaleratu", "despedir"], ["lana utzi", "dejar el trabajo"], ["kontratua", "el contrato"], ["behin-behinekoa", "temporal, provisional"], ["finkoa", "fijo"],
+      ["proba aldia", "el periodo de prueba"], ["prestakuntza", "la formación"], ["titulazioa", "la titulación"], ["esperientzia", "la experiencia"],
+      ["gaitasuna", "la capacidad, la competencia"], ["baldintza", "la condición, el requisito"], ["ardura", "la responsabilidad"], ["saila", "el departamento"],
+      ["egoitza", "la sede"], ["igoera", "el ascenso / la subida"], ["soldata igoera", "la subida de sueldo"], ["sindikatua", "el sindicato"], ["greba", "la huelga"],
+      ["epea", "el plazo"], ["lan karga", "la carga de trabajo"], ["estresa", "el estrés"], ["erretiroa hartu", "jubilarse"], ["pentsioa", "la pensión"],
+      ["telelana", "el teletrabajo"], ["negoziazioa", "la negociación"], ["antolatu", "organizar"], ["aurkeztu", "presentar"], ["enpresaburua", "el empresario"],
+    ],
+  },
+  {
+    topic: "Estudios y formación",
+    words: [
+      ["unibertsitate gradua", "el grado universitario"], ["ikasgaia", "la asignatura"], ["eskola saioa", "la clase"], ["hitzaldia", "la conferencia"], ["mintegia", "el seminario"],
+      ["gradu amaierako lana", "el trabajo de fin de grado"], ["ikerketa", "la investigación"], ["beka", "la beca"], ["matrikula", "la matrícula"],
+      ["izena eman", "inscribirse"], ["gainditu", "aprobar, superar"], ["huts egin", "suspender / fallar"], ["nota", "la nota"], ["titulua", "el título"],
+      ["batxilergoa", "el bachillerato"], ["hezkuntza", "la educación"], ["liburutegia", "la biblioteca"], ["ezagutza", "el conocimiento"], ["laburpena", "el resumen"],
+      ["euskaltegia", "el euskaltegi (escuela de euskera)"], ["lanbide heziketa", "la formación profesional"], ["ikasgela", "el aula"], ["klasera joan", "ir a clase"],
+      ["sakondu", "profundizar"], ["buruz ikasi", "aprender de memoria"], ["ariketa", "el ejercicio"], ["akatsa", "el error"], ["zuzendu", "corregir"],
+    ],
+  },
+  {
+    topic: "Medio ambiente",
+    words: [
+      ["ingurumena", "el medio ambiente"], ["klima", "el clima"], ["klima aldaketa", "el cambio climático"], ["berotze globala", "el calentamiento global"],
+      ["kutsadura", "la contaminación"], ["kutsatu", "contaminar"], ["energia", "la energía"], ["energia berriztagarriak", "las energías renovables"],
+      ["eguzki energia", "la energía solar"], ["haize energia", "la energía eólica"], ["aurreztu", "ahorrar"], ["xahutu", "derrochar"], ["birziklatu", "reciclar"],
+      ["hondakinak", "los residuos"], ["plastikoa", "el plástico"], ["iraunkorra", "sostenible"], ["iraunkortasuna", "la sostenibilidad"], ["espeziea", "la especie"],
+      ["desagertzeko arriskuan", "en peligro de extinción"], ["lehortea", "la sequía"], ["uholdea", "la inundación"], ["baliabidea", "el recurso"],
+      ["ekologikoa", "ecológico"], ["garraio publikoa", "el transporte público"], ["edukiontzia", "el contenedor"], ["konposta", "el compost"],
+      ["babestu", "proteger"], ["kaltea", "el daño"],
+    ],
+  },
+  {
+    topic: "Medios y tecnología",
+    words: [
+      ["hedabideak", "los medios de comunicación"], ["sare sozialak", "las redes sociales"], ["izenburua", "el titular, el título"], ["artikulua", "el artículo"],
+      ["kazetaria", "el periodista"], ["erredakzioa", "la redacción"], ["emanaldia", "la emisión"], ["zuzenean", "en directo"], ["publizitatea", "la publicidad"],
+      ["harpidetza", "la suscripción"], ["gailua", "el dispositivo"], ["pantaila", "la pantalla"], ["teklatua", "el teclado"], ["esteka", "el enlace"],
+      ["klik egin", "hacer clic"], ["fitxategia igo", "subir un archivo"], ["gorde", "guardar"], ["ezabatu", "borrar"], ["eguneratu", "actualizar"],
+      ["sarea", "la red"], ["datuak", "los datos"], ["datuen babesa", "la protección de datos"], ["erabiltzailea", "el usuario"], ["bilatzailea", "el buscador"],
+      ["gezurrezko albistea", "la noticia falsa"], ["digitala", "digital"], ["fitxategia", "el archivo"], ["mezu elektronikoa", "el email"],
+    ],
+  },
+  {
+    topic: "Sociedad y política",
+    words: [
+      ["gizartea", "la sociedad"], ["politika", "la política"], ["gobernua", "el gobierno"], ["legebiltzarra", "el parlamento"], ["alderdia", "el partido"],
+      ["hauteskundeak", "las elecciones"], ["bozkatu", "votar"], ["herritarra", "el ciudadano"], ["legea", "la ley"], ["eskubidea", "el derecho"],
+      ["betebeharra", "el deber"], ["askatasuna", "la libertad"], ["berdintasuna", "la igualdad"], ["demokrazia", "la democracia"], ["manifestazioa", "la manifestación"],
+      ["protesta egin", "protestar"], ["gehiengoa", "la mayoría"], ["gutxiengoa", "la minoría"], ["immigrazioa", "la inmigración"], ["integrazioa", "la integración"],
+      ["aurreiritzia", "el prejuicio"], ["diskriminazioa", "la discriminación"], ["pobrezia", "la pobreza"], ["aberastasuna", "la riqueza"], ["langabezia", "el desempleo"],
+      ["boluntariotza", "el voluntariado"], ["zerga", "el impuesto"], ["udala", "el ayuntamiento (institución)"], ["Eusko Jaurlaritza", "el Gobierno Vasco"],
+      ["aldundia", "la diputación"],
+    ],
+  },
+  {
+    topic: "Salud y estilo de vida",
+    words: [
+      ["elikadura", "la alimentación"], ["dieta", "la dieta"], ["begetarianoa", "vegetariano"], ["beganoa", "vegano"], ["bitaminak", "las vitaminas"],
+      ["gorputz pisua", "el peso corporal"], ["argaldu", "adelgazar"], ["gizendu", "engordar"], ["mugitu", "moverse"], ["entrenatu", "entrenar"],
+      ["gimnasioa", "el gimnasio"], ["erlaxatu", "relajarse"], ["loa", "el sueño (dormir)"], ["mendekotasuna", "la adicción / la dependencia"], ["erre", "fumar / quemar"],
+      ["erretzeari utzi", "dejar de fumar"], ["prebenitu", "prevenir"], ["azterketa medikoa", "la revisión médica"], ["sintoma", "el síntoma"], ["terapia", "la terapia"],
+      ["ebakuntza", "la operación"], ["ongizatea", "el bienestar"], ["orekatua", "equilibrado"], ["adimena", "la mente, el intelecto"], ["kirola egin", "hacer deporte"],
+      ["osasungarria", "saludable"],
+    ],
+  },
+  {
+    topic: "Opiniones y debate",
+    words: [
+      ["nire ustez", "en mi opinión"], ["iritzia", "la opinión"], ["uste dut", "creo"], ["ados egon", "estar de acuerdo"], ["ez nago ados", "no estoy de acuerdo"],
+      ["arrazoia izan", "tener razón"], ["oker egon", "estar equivocado"], ["abantaila", "la ventaja"], ["desabantaila", "la desventaja"], ["alde batetik", "por un lado"],
+      ["bestetik", "por otro lado"], ["gainera", "además"], ["aldiz", "en cambio"], ["dena den", "de todas formas"], ["beraz", "por lo tanto"], ["horregatik", "por eso"],
+      ["izan ere", "de hecho"], ["adibidez", "por ejemplo"], ["gaia", "el tema"], ["eztabaida", "el debate, la discusión"], ["konbentzitu", "convencer"],
+      ["irtenbidea", "la solución"], ["arazoa", "el problema"], ["defendatu", "defender"], ["kritikatu", "criticar"], ["ikuspuntua", "el punto de vista"],
+      ["egia esan", "a decir verdad"], ["laburbilduz", "en resumen"], ["argudioa", "el argumento"],
+    ],
+  },
+  {
+    topic: "Sentimientos y carácter",
+    words: [
+      ["emozioa", "la emoción"], ["sentimendua", "el sentimiento"], ["poza", "la alegría"], ["tristura", "la tristeza"], ["amorrua", "la rabia"],
+      ["beldurra", "el miedo"], ["etsipena", "la decepción, la desesperanza"], ["etsita", "decepcionado"], ["jeloskeria", "los celos"], ["jeloskorra", "celoso"],
+      ["inbidia", "la envidia"], ["lotsa", "la vergüenza"], ["lotsatu", "avergonzarse"], ["harrotasuna", "el orgullo"], ["harro", "orgulloso"],
+      ["konfiantza", "la confianza"], ["fidatu", "fiarse"], ["pazientzia", "la paciencia"], ["pazientzia handikoa", "paciente"], ["zintzoa", "honesto"],
+      ["lotsatia", "tímido"], ["irekia", "abierto"], ["jakin-mina", "la curiosidad"], ["burugogorra", "testarudo"], ["eskuzabala", "generoso"],
+      ["berekoia", "egoísta"], ["baikorra", "optimista"], ["ezkorra", "pesimista"], ["kezkatu", "preocuparse"], ["haserretu", "enfadarse"], ["aspertu", "aburrirse"],
+      ["faltan bota", "echar de menos"],
+    ],
+  },
+  {
+    topic: "Cultura y tradiciones",
+    words: [
+      ["kultura", "la cultura"], ["tradizioa", "la tradición"], ["erakusketa", "la exposición"], ["ikuskizuna", "el espectáculo"], ["antzerkia", "el teatro"],
+      ["agertokia", "el escenario"], ["ikusleak", "el público"], ["txaloak", "los aplausos"], ["kontzertua", "el concierto"], ["jaialdia", "el festival"],
+      ["gidaria", "el guía / el conductor"], ["bisita gidatua", "la visita guiada"], ["ondarea", "el patrimonio"], ["alde zaharra", "el casco viejo"],
+      ["artelana", "la obra de arte"], ["margolana", "el cuadro"], ["eskultura", "la escultura"], ["artista", "el artista"], ["idazlea", "el escritor"],
+      ["eleberria", "la novela"], ["olerkia", "el poema"], ["bertsolaria", "el bertsolari (improvisador de versos)"], ["bertsoa", "el verso improvisado"],
+      ["herri kirolak", "el deporte rural vasco"], ["pilota", "la pelota vasca"], ["trikitixa", "la trikitixa (acordeón)"], ["txistua", "el txistu"],
+      ["jaiak", "las fiestas"], ["atzerria", "el extranjero"], ["atzerrian", "en el extranjero"], ["atzerritarra", "el extranjero (persona)"],
+    ],
+  },
+  {
+    topic: "Verbos",
+    words: [
+      ["onartu", "aceptar"], ["ukatu", "rechazar / negar"], ["baimendu", "permitir"], ["debekatu", "prohibir"], ["saihestu", "evitar"], ["eskuratu", "obtener"],
+      ["garatu", "desarrollar"], ["hobetu", "mejorar"], ["okertu", "empeorar"], ["handitu", "aumentar"], ["txikitu", "disminuir"], ["alderatu", "comparar"],
+      ["deskribatu", "describir"], ["jakinarazi", "informar, comunicar"], ["gomendatu", "recomendar, aconsejar"], ["proposatu", "proponer"], ["erabaki", "decidir"],
+      ["menpe egon", "depender"], ["eragin", "influir / provocar"], ["gertatu", "ocurrir"], ["konturatu", "darse cuenta"], ["kexatu", "quejarse"],
+      ["barkamena eskatu", "pedir perdón"], ["eskertu", "agradecer"], ["moldatu", "apañárselas / adaptar"], ["aurre egin", "hacer frente"], ["arazoa konpondu", "resolver el problema"],
+      ["jasan", "soportar"], ["elkarrekin bizi", "convivir"], ["hazi", "crecer"], ["jaio", "nacer"], ["hil", "morir"], ["aurreikusi", "prever"],
+      ["merezi izan", "merecer la pena"], ["falta izan", "faltar"], ["parte hartu", "participar"], ["ohitu", "acostumbrarse"],
+    ],
+  },
+  {
+    topic: "Conectores y expresiones",
+    words: [
+      ["lehenik", "primero"], ["lehenik eta behin", "en primer lugar"], ["azkenik", "por último"], ["nahiz eta", "aunque"], ["arren", "aunque, a pesar de"],
+      ["bitartean", "mientras"], ["-elako", "porque (sufijo verbal)"], ["zeren", "ya que"], ["-tzeko", "para (+ verbo, finalidad)"], ["baldin eta", "siempre que, si"],
+      ["ezean", "a falta de, si no"], ["-en arte", "hasta que"], ["bezain laster", "tan pronto como"], ["hala ere", "sin embargo"], ["behintzat", "al menos"],
+      ["are gehiago", "aún más"], ["agian", "quizá"], ["jakina", "por supuesto"], ["zoritxarrez", "por desgracia"], ["zorionez", "por suerte"],
+      ["ondorioz", "en consecuencia"], ["benetan", "de verdad"], ["oro har", "en general"], ["bide batez", "por cierto"], ["bestalde", "por otra parte"],
+      ["hots", "es decir"], ["batez ere", "sobre todo"],
+    ],
+  },
+];
